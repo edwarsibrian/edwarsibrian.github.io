@@ -22,3 +22,6 @@ jobs:
 
       - name: Verificar referencias locales
         run: python3 scripts/check-local-refs.py
+
+      - name: Compilar Bicep
+        run: az bicep build --file infra/main.bicep --stdout > /dev/null
