@@ -8,8 +8,8 @@
       b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === lang));
     });
     document.title = lang === 'es'
-      ? 'Edwar Morales — Senior Software Engineer (C#/.NET · Node.js/TypeScript · React)'
-      : 'Edwar Morales — Senior Software Engineer (C#/.NET · Node.js/TypeScript · React)';
+      ? 'Edwar Morales — Senior Software Engineer (.NET · Node.js · React)'
+      : 'Edwar Morales — Senior Software Engineer (.NET · Node.js · React)';
   }
 
   function initial() {
