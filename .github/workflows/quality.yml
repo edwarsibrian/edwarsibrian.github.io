@@ -1,0 +1,24 @@
+name: quality
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validar HTML
+        run: npx --yes html-validate@8 "site/*.html"
+
+      - name: Validar JSON de configuración
+        run: python3 -m json.tool site/staticwebapp.config.json > /dev/null
+
+      - name: Verificar referencias locales
+        run: python3 scripts/check-local-refs.py
